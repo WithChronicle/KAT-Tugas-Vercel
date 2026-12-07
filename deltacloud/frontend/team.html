@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tim DeltaCloud — Lab Borrowing System</title>
+  <meta name="description" content="Profil anggota Kelompok DeltaCloud (IF-12-02), pengembang DeltaCloud Lab Borrowing System.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/team.css">
+</head>
+<body>
+  <header class="t-top"><div class="in">
+    <div class="brand"><span class="logo"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><div><b>DeltaCloud</b><small>Lab Borrowing System</small></div></div>
+    <nav><a class="nav-item" href="index.html"><span>Aplikasi</span></a><a class="nav-item active" href="team.html"><span>Tim Kami</span></a></nav>
+  </div></header>
+
+  <section class="hero"><div class="in">
+    <span class="eyebrow">Kelompok DeltaCloud · IF-12-02</span>
+    <h1>Tim di balik DeltaCloud</h1>
+    <p>DeltaCloud adalah sistem peminjaman peralatan laboratorium: mencatat alat, anggota, dan peminjaman, lengkap dengan stok otomatis dan penanda keterlambatan. Dibangun bertahap pada mata kuliah Komputasi Awan dan Terdistribusi.</p>
+    <div class="chips"><span class="chip2 hl">Front-end di Vercel (PaaS)</span><span class="chip2">HTML · CSS · JavaScript</span><span class="chip2">Flask REST API</span><span class="chip2">AWS EC2 (IaaS)</span></div>
+  </div></section>
+
+  <section class="sec">
+    <h2>Anggota Tim (<span id="count">4</span>)</h2>
+    <p class="sub">Mahasiswa S1 Teknik Informatika, Universitas Telkom Purwokerto.</p>
+    <div class="members" id="members"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Perjalanan proyek</h2>
+    <p class="sub">Aplikasi yang sama berkembang dari rancangan hingga dipasang di cloud.</p>
+    <div class="steps">
+      <div class="step"><span class="tag">TUGAS 9–10</span><h3>Wireframe &amp; arsitektur</h3><p>Rancangan halaman Login, Register, dan Dashboard serta gambaran arsitektur komputasi awan.</p></div>
+      <div class="step"><span class="tag">TUGAS 11 · IaaS</span><h3>Kode &amp; server di AWS EC2</h3><p>Front-end dan back-end dibuat, dijalankan pada instance EC2, dan dianalisis permasalahannya.</p></div>
+      <div class="step now"><span class="tag">TUGAS 12 · PaaS</span><h3>Front-end di Vercel</h3><p>Front-end di-deploy ke Vercel: tanpa mengelola server, dengan HTTPS dan domain otomatis.</p></div>
+    </div>
+  </section>
+
+  <footer class="t-foot"><span>© 2026 Kelompok DeltaCloud · Universitas Telkom Purwokerto</span><span>Mata kuliah Komputasi Awan dan Terdistribusi · Dosen: Cahyo Prihantoro</span></footer>
+  <script src="js/members.js"></script>
+  <script src="js/team.js"></script>
+</body>
+</html>
